@@ -1,0 +1,17 @@
+# Archivos de compilación y salida binaria
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+*.exe
+*.dll
+
+# Carpetas de paquetes y dependencias (NuGet)
+[Pp]ackages/
+# Archivos de usuario/solución de Visual Studio
+*.suo 
+*.user
+*.bak
+
+# Archivos/carpetas temporales de Visual Studio
+.vs/
